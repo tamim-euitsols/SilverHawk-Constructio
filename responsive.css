@@ -1,0 +1,59 @@
+@media only screen and (max-width:990px) {
+    header .nav-menu .container .nav-column ul li {
+        padding: 0 15px;
+    }
+
+}
+
+@media only screen and (max-width:767px) {
+    .desktop-menu {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    header .top-header .container {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .gallery_section .container .gallery {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .about-section .container {
+
+        grid-template-columns: 1fr;
+    }
+
+    .Services-section .services {
+        grid-template-columns: 1fr;
+    }
+
+    .slider-section .sliderOne {
+        background-image: url('images/mobile-slder-bg.jpg');
+
+    }
+}
+
+
+@media only screen and (max-width:600px) {
+
+    header .top-header .container {
+        grid-template-columns: 1fr;
+    }
+
+    header .top-header .container .right-side {
+        text-align: center;
+        order: 1;
+        margin-bottom: 10px;
+    }
+
+    header .top-header .container .left-side {
+        text-align: center;
+        order: 2;
+    }
+}
